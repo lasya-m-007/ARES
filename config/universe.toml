@@ -1,0 +1,3 @@
+equity = ["SPY", "QQQ", "IWM", "EFA", "EEM"]
+bonds = ["SHY", "IEF", "TLT", "LQD"]
+gold = ["GLD"]
